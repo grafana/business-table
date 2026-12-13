@@ -534,6 +534,16 @@ describe('TablePanel', () => {
     expect(selectors.scrollContainer()).toBeInTheDocument();
   });
 
+  it('Should not crash if grafana version is hidden', async () => {
+    Object.assign(config, {
+      buildInfo: { version: '' },
+    });
+
+    await act(async () => render(getComponent({})));
+
+    expect(selectors.scrollContainer()).toBeInTheDocument();
+  });
+
   it('Should switch tables and apply different highlight options', async () => {
     const tables = [
       createTableConfig({
