@@ -558,7 +558,8 @@ export const TablePanel: React.FC<Props> = ({
             isFocused.current = true;
           }}
         >
-          {semver.lt(config.buildInfo.version, '11.5.0') ? (
+          {/* Version is empty for anonymous users when Grafana hides it */}
+          {semver.valid(config.buildInfo.version) && semver.lt(config.buildInfo.version, '11.5.0') ? (
             <div
               ref={scrollableContainerRef}
               className={styles.content}
