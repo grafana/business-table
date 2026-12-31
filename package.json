@@ -55,7 +55,7 @@
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-webpack-plugin": "^5.0.0",
     "fork-ts-checker-webpack-plugin": "^9.1.0",
-    "glob": "^14.0.3",
+    "glob": "^15.0.0",
     "identity-obj-proxy": "3.0.0",
     "imports-loader": "^5.0.0",
     "jest": "^30.3.0",
@@ -106,19 +106,19 @@
   },
   "overrides": {
     "@jest/reporters@30.3.0": {
-      "glob": "^11.1.0"
+      "glob": "^15.0.0"
     },
     "jest-config@30.3.0": {
-      "glob": "^11.1.0"
+      "glob": "^15.0.0"
     },
     "jest-runtime@30.3.0": {
-      "glob": "^11.1.0"
+      "glob": "^15.0.0"
     },
     "rimraf@5.0.10": {
-      "glob": "^11.1.0"
+      "glob": "^15.0.0"
     },
     "test-exclude": {
-      "glob": "^7.2.3"
+      "glob": "^14.0.0"
     }
   }
 }
